@@ -1,0 +1,26 @@
+# === Python Ignore ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.pytest_cache/
+
+# === R Ignore ===
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rcheck/
+
+# === OS & System Files ===
+.DS_Store
+Thumbs.db
+
+# === Optional Data Safeguard ===
+# Uncomment the line below if you want to prevent large generated raw CSVs 
+# from being uploaded, forcing students to run your Python generator script instead.
+# *.csv'test'  
